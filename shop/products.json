@@ -1,11 +1,32 @@
 {
  "products": [
   {
-   "id": "6b2074fed80b71ac36066673",
-   "title": "Funny Meme Gift Pillow",
-   "url": "https://www.etsy.com/listing/4640420808/funny-meme-gift-pillow-tech-parody-humor",
-   "image": "https://images.printify.com/mockup/6b2074fed80b71ac36066673/41521/47613/funny-meme-gift-pillow-tech-parody-humor-throw-pillow-dorm-room-decor-internet-joke-gag-gift.jpg?camera_label=front",
-   "from": "$45.99"
+   "id": "6b2111893691440e63029d7f",
+   "title": "Superhero Parody Meme Hoodie",
+   "url": "https://www.etsy.com/listing/4640738946/superhero-parody-meme-hoodie-funny",
+   "image": "https://images.printify.com/mockup/6b2111893691440e63029d7f/32912/98424/superhero-parody-meme-hoodie-funny-napping-hero-sweatshirt-gift-for-comic-fans-and-sleepy-friends.jpg?camera_label=front",
+   "from": "$47.99"
+  },
+  {
+   "id": "6b21116a91deabe3da07621a",
+   "title": "Superhero Parody Meme Shirt",
+   "url": "https://www.etsy.com/listing/4640738884/superhero-parody-meme-shirt-funny-hero",
+   "image": "https://images.printify.com/mockup/6b21116a91deabe3da07621a/12100/102005/superhero-parody-meme-shirt-funny-hero-nap-joke-tee-sarcastic-graphic-gift-for-fans-of-spoof-humor.jpg?camera_label=front-2",
+   "from": "$29.99"
+  },
+  {
+   "id": "6b207326ed8b2e2598070634",
+   "title": "Funny Meme Phone Case",
+   "url": "https://www.etsy.com/listing/4640428843/funny-meme-phone-case-incoming-call-joke",
+   "image": "https://images.printify.com/mockup/6b207326ed8b2e2598070634/93905/136144/funny-meme-phone-case-incoming-call-joke-tough-case-for-iphone-and-samsung-galaxy-gag-gift-for-meme-lovers.jpg?camera_label=front",
+   "from": "$31.99"
+  },
+  {
+   "id": "6b2072c4c46d9c8c56023981",
+   "title": "Pigeon Meme Phone Case",
+   "url": "https://www.etsy.com/listing/4640428757/pigeon-meme-phone-case-funny-cursed",
+   "image": "https://images.printify.com/mockup/6b2072c4c46d9c8c56023981/93905/136144/pigeon-meme-phone-case-funny-cursed-humor-tough-case-for-iphone-and-samsung-galaxy-absurd-bird-gift-for-meme-lovers.jpg?camera_label=front",
+   "from": "$31.99"
   },
   {
    "id": "6b207181d710c6f2470d30ff",
@@ -36,5 +57,5 @@
    "from": "$29.99"
   }
  ],
- "notice": "\u23f0 Last days for Christmas delivery in the US: order by Mon, Dec 14! \ud83c\udf84"
+ "notice": "\ud83c\udf84 Holiday note: orders placed now arrive after Christmas (the last day to order for Christmas delivery was Mon, Dec 14)."
 }
